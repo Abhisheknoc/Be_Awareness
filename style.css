@@ -1,0 +1,415 @@
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fffdf6;
+    color: #30382c;
+    line-height: 1.7;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+h1, h2, h3 {
+    line-height: 1.3;
+}
+
+h2 {
+    font-size: 34px;
+    margin-bottom: 20px;
+    color: #315b35;
+}
+
+h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+    color: #426b3d;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+ul {
+    padding-left: 22px;
+}
+
+li {
+    margin-bottom: 12px;
+}
+
+/* HEADER */
+header {
+    background-color: #315b35;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-content {
+    min-height: 75px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 27px;
+    color: white;
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.2s;
+}
+
+nav a:hover {
+    color: #e9d98b;
+}
+
+.menu-button {
+    display: none;
+    background: transparent;
+    border: 0;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* HOME SECTION */
+.hero {
+    background-color: #edf3e5;
+    padding: 65px 0;
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.eyebrow {
+    color: #8b782e;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.hero h2 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    max-width: 550px;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.main-button,
+.secondary-button {
+    display: inline-block;
+    background-color: #426b3d;
+    color: white;
+    border: none;
+    padding: 12px 23px;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+    text-decoration: none;
+    margin-top: 12px;
+}
+
+.main-button:hover,
+.secondary-button:hover {
+    background-color: #294b2c;
+}
+
+/* GENERAL SECTIONS */
+.section {
+    padding: 70px 0;
+}
+
+.light-section {
+    background-color: #f0f4e9;
+}
+
+.section-intro {
+    max-width: 800px;
+    margin-bottom: 35px;
+}
+
+/* IMAGE AND TEXT LAYOUT */
+.content-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    margin-top: 35px;
+    margin-bottom: 45px;
+}
+
+.content-image {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+    border-radius: 10px;
+}
+
+.reverse {
+    direction: rtl;
+}
+
+.reverse > * {
+    direction: ltr;
+}
+
+/* INFORMATION CARDS */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+    margin-top: 30px;
+}
+
+.info-card {
+    background-color: white;
+    border: 1px solid #dce5d3;
+    border-radius: 9px;
+    padding: 25px;
+}
+
+.info-card p {
+    margin-bottom: 0;
+}
+
+/* TEXT PANEL */
+.text-panel {
+    background-color: white;
+    padding: 30px;
+    border-left: 5px solid #73945b;
+    border-radius: 7px;
+    margin: 30px 0;
+}
+
+/* MAINTENANCE CHECKLIST */
+.checklist {
+    background-color: white;
+    padding: 30px;
+    border-radius: 9px;
+    border: 1px solid #dce5d3;
+    margin-top: 30px;
+}
+
+.check-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid #eeeeee;
+    cursor: pointer;
+}
+
+.check-item input {
+    width: 17px;
+    height: 17px;
+    accent-color: #426b3d;
+}
+
+.progress-area {
+    margin-top: 25px;
+}
+
+.progress-track {
+    width: 100%;
+    height: 12px;
+    background-color: #e5e9df;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#progressBar {
+    width: 0%;
+    height: 100%;
+    background-color: #648b4e;
+    transition: width 0.3s ease;
+}
+
+.secondary-button {
+    background-color: #777d6e;
+}
+
+/* CONTACT FORM */
+.contact-form {
+    max-width: 650px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact-form label {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd4c3;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 15px;
+    background-color: white;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: 2px solid #73945b;
+    border-color: #73945b;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+#formMessage {
+    margin-top: 12px;
+    color: #315b35;
+    font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+    background-color: #315b35;
+    color: white;
+    text-align: center;
+    padding: 35px 0;
+}
+
+footer h2 {
+    color: white;
+    font-size: 25px;
+}
+
+footer p {
+    margin-bottom: 8px;
+}
+
+/* MOBILE AND TABLET RESPONSIVENESS */
+@media (max-width: 850px) {
+    .header-content {
+        position: relative;
+    }
+
+    .menu-button {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background-color: #315b35;
+        padding: 20px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    .hero-content,
+    .content-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .reverse {
+        direction: ltr;
+    }
+
+    .hero h2 {
+        font-size: 36px;
+    }
+
+    .hero-image img {
+        height: 330px;
+    }
+
+    .content-image {
+        height: 320px;
+    }
+}
+
+@media (max-width: 600px) {
+    .container {
+        width: 92%;
+    }
+
+    .section {
+        padding: 50px 0;
+    }
+
+    .hero {
+        padding: 45px 0;
+    }
+
+    .hero h2 {
+        font-size: 32px;
+    }
+
+    h2 {
+        font-size: 28px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .content-image {
+        height: 270px;
+    }
+
+    .hero-image img {
+        height: 270px;
+    }
+
+    .text-panel,
+    .checklist {
+        padding: 20px;
+    }
+}
